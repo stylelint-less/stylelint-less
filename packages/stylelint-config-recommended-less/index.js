@@ -17,6 +17,7 @@ export default {
     'at-rule-prelude-no-invalid': null,
     'declaration-property-value-no-unknown': null,
     'container-name-pattern': null,
+    'value-no-invalid': null,
     'less/color-no-invalid-hex': true,
     'less/no-duplicate-variables': true,
   },
