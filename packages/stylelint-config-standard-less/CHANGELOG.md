@@ -1,5 +1,14 @@
 # stylelint-config-standard-less
 
+## 5.0.1
+
+### Patch Changes
+
+- Update `stylelint-config-recommended` to 19.1.0 and `stylelint-config-standard` to 41.1.0
+- Updated dependencies
+- Updated dependencies [e0996d3]
+  - stylelint-config-recommended-less@5.0.1
+
 ## 5.0.0
 
 ### Major Changes

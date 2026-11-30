@@ -1,5 +1,12 @@
 # stylelint-config-recommended-less
 
+## 5.0.1
+
+### Patch Changes
+
+- Update `stylelint-config-recommended` to 19.1.0 and `stylelint-config-standard` to 41.1.0
+- e0996d3: Disable `value-no-invalid`, which reports valid Less operations such as `1 - @variable * 2` as invalid (#159)
+
 ## 5.0.0
 
 ### Major Changes
