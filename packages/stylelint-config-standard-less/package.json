@@ -1,6 +1,6 @@
 {
   "name": "stylelint-config-standard-less",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "description": "The standard Less config for Stylelint",
   "keywords": [
     "less",
