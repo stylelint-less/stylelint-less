@@ -3,7 +3,7 @@ packages:
 
 catalog:
   postcss: ^8
-  postcss-less: ^7
+  postcss-less: ^8
   stylelint: ^18
 
 onlyBuiltDependencies:
