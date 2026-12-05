@@ -9,12 +9,12 @@
     "typecheck": "pnpm -r typecheck"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@types/node": "^26.6.6",
-    "fallow": "^3.43.2",
+    "fallow": "^3.52.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.1",
-    "oxfmt": "^0.79.0",
+    "oxfmt": "^0.81.0",
     "typescript": "^7.0.2"
   },
   "lint-staged": {
