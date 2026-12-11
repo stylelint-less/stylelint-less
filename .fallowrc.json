@@ -1,10 +1,6 @@
 {
   "$schema": "./node_modules/fallow/schema.json",
-  "ignoreDependencies": [
-    "@babel/preset-env",
-    "stylelint-less",
-    "stylelint-config-recommended-less"
-  ],
+  "ignoreDependencies": ["stylelint-less", "stylelint-config-recommended-less"],
   "ignoreExports": [
     {
       "file": "packages/stylelint-less/src/rules/**/index.js",
