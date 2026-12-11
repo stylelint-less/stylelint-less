@@ -44,8 +44,8 @@
     "postcss-value-parser": "4.2.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.2",
-    "@babel/preset-env": "^8.0.7",
+    "@babel/core": "^8.1.7",
+    "@babel/preset-env": "^8.1.5",
     "@types/jest": "^30.0.0",
     "@types/postcss-less": "^4.0.7",
     "jest": "^30.5.2",
