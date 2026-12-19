@@ -10,8 +10,8 @@ catalogs:
       specifier: ^8
       version: 8.5.35
     postcss-less:
-      specifier: ^8
-      version: 8.1.0
+      specifier: ^9
+      version: 9.0.0
     stylelint:
       specifier: ^18
       version: 18.2.0
@@ -50,7 +50,7 @@ importers:
     dependencies:
       postcss-less:
         specifier: 'catalog:'
-        version: 8.1.0(postcss@8.5.35)
+        version: 9.0.0(postcss@8.5.35)
       stylelint:
         specifier: 'catalog:'
         version: 18.2.0
@@ -105,13 +105,13 @@ importers:
         version: 4.0.7
       jest:
         specifier: ^30.5.2
-        version: 30.5.2(@types/node@26.6.12)
+        version: 30.5.2(@types/node@26.6.12)(supports-color@8.1.1)
       jest-preset-stylelint:
         specifier: ^10.0.0
-        version: 10.0.0(jest@30.5.2(@types/node@26.6.12))(stylelint@18.2.0)
+        version: 10.0.0(jest@30.5.2(@types/node@26.6.12)(supports-color@8.1.1))(stylelint@18.2.0)
       postcss-less:
         specifier: 'catalog:'
-        version: 8.1.0(postcss@8.5.35)
+        version: 9.0.0(postcss@8.5.35)
       stylelint:
         specifier: 'catalog:'
         version: 18.2.0
@@ -2226,8 +2226,8 @@ packages:
     resolution: {integrity: sha512-HRDzbaKjC+AOWVXxAU/x54COGeIv9eb+6CkDSQoNTt4XyWoIJvuPsXizxu/Fr23EiekbtZwmh1IcIG/l/a10GQ==}
     engines: {node: '>=8'}
 
-  postcss-less@8.1.0:
-    resolution: {integrity: sha512-zxF4VAtac4EBH6ws1w7hVz7ygPnA8W5RVXi+BGvsjVUPd+TPqLaLI2JJXVYnBBpOFoux81na42SOrWCZykH80w==}
+  postcss-less@9.0.0:
+    resolution: {integrity: sha512-o9z2tbbU5xMSHpTsfa6z7QDfQSrmO5Nazo/bNd8Jy9SAMSWDA03AM71N94+wzjQmNVohDgvJKWkz3eWphaJrWQ==}
     engines: {node: '>=22'}
     peerDependencies:
       postcss: ^8.5.33
@@ -2522,20 +2522,20 @@ snapshots:
 
   '@babel/compat-data@8.1.7': {}
 
-  '@babel/core@7.29.19':
+  '@babel/core@7.29.19(supports-color@8.1.1)':
     dependencies:
       '@babel/code-frame': 7.29.17
       '@babel/generator': 7.29.19
       '@babel/helper-compilation-targets': 7.29.17
-      '@babel/helper-module-transforms': 7.29.17(@babel/core@7.29.19)
+      '@babel/helper-module-transforms': 7.29.17(@babel/core@7.29.19(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/helpers': 7.29.19
       '@babel/parser': 7.29.19
       '@babel/template': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.18(supports-color@8.1.1)
       '@babel/types': 7.29.18
       '@jridgewell/remapping': 2.3.5
       convert-source-map: 2.0.0
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@8.1.1)
       gensync: 1.0.0-beta.2
       json5: 2.2.3
       semver: 6.3.2
@@ -2627,9 +2627,9 @@ snapshots:
       '@babel/traverse': 8.1.7
       '@babel/types': 8.1.6
 
-  '@babel/helper-module-imports@7.29.17':
+  '@babel/helper-module-imports@7.29.17(supports-color@8.1.1)':
     dependencies:
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.18(supports-color@8.1.1)
       '@babel/types': 7.29.18
     transitivePeerDependencies:
       - supports-color
@@ -2639,12 +2639,12 @@ snapshots:
       '@babel/traverse': 8.1.7
       '@babel/types': 8.1.6
 
-  '@babel/helper-module-transforms@7.29.17(@babel/core@7.29.19)':
+  '@babel/helper-module-transforms@7.29.17(@babel/core@7.29.19(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@babel/core': 7.29.19
-      '@babel/helper-module-imports': 7.29.17
+      '@babel/core': 7.29.19(supports-color@8.1.1)
+      '@babel/helper-module-imports': 7.29.17(supports-color@8.1.1)
       '@babel/helper-validator-identifier': 7.29.17
-      '@babel/traverse': 7.29.18
+      '@babel/traverse': 7.29.18(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -2753,89 +2753,89 @@ snapshots:
       '@babel/core': 8.1.7
       '@babel/helper-plugin-utils': 8.1.5(@babel/core@8.1.7)
 
-  '@babel/plugin-syntax-async-generators@7.8.4(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-async-generators@7.8.4(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-bigint@7.8.3(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-bigint@7.8.3(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-class-properties@7.12.13(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-class-properties@7.12.13(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-class-static-block@7.14.5(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-class-static-block@7.14.5(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-import-attributes@7.29.7(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-import-attributes@7.29.7(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-import-meta@7.10.4(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-import-meta@7.10.4(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-json-strings@7.8.3(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-json-strings@7.8.3(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-jsx@7.29.17(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-jsx@7.29.17(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-logical-assignment-operators@7.10.4(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-logical-assignment-operators@7.10.4(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-nullish-coalescing-operator@7.8.3(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-nullish-coalescing-operator@7.8.3(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-numeric-separator@7.10.4(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-numeric-separator@7.10.4(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-object-rest-spread@7.8.3(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-object-rest-spread@7.8.3(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-optional-catch-binding@7.8.3(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-optional-catch-binding@7.8.3(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-optional-chaining@7.8.3(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-optional-chaining@7.8.3(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-private-property-in-object@7.14.5(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-private-property-in-object@7.14.5(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-top-level-await@7.14.5(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-top-level-await@7.14.5(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
-  '@babel/plugin-syntax-typescript@7.29.17(@babel/core@7.29.19)':
+  '@babel/plugin-syntax-typescript@7.29.17(@babel/core@7.29.19(supports-color@8.1.1))':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-transform-arrow-functions@8.1.5(@babel/core@8.1.7)':
@@ -3218,7 +3218,7 @@ snapshots:
       '@babel/parser': 8.1.7
       '@babel/types': 8.1.6
 
-  '@babel/traverse@7.29.18':
+  '@babel/traverse@7.29.18(supports-color@8.1.1)':
     dependencies:
       '@babel/code-frame': 7.29.17
       '@babel/generator': 7.29.19
@@ -3226,7 +3226,7 @@ snapshots:
       '@babel/parser': 7.29.19
       '@babel/template': 7.29.17
       '@babel/types': 7.29.18
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -3443,13 +3443,13 @@ snapshots:
       jest-util: 30.5.1
       slash: 3.0.0
 
-  '@jest/core@30.5.2':
+  '@jest/core@30.5.2(supports-color@8.1.1)':
     dependencies:
       '@jest/console': 30.5.2
       '@jest/pattern': 30.5.0
-      '@jest/reporters': 30.5.2
+      '@jest/reporters': 30.5.2(supports-color@8.1.1)
       '@jest/test-result': 30.5.2
-      '@jest/transform': 30.5.2
+      '@jest/transform': 30.5.2(supports-color@8.1.1)
       '@jest/types': 30.5.1
       '@types/node': 26.6.12
       ansi-escapes: 4.3.2
@@ -3459,15 +3459,15 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       graceful-fs: 4.2.12
       jest-changed-files: 30.5.1
-      jest-config: 30.5.2(@types/node@26.6.12)
+      jest-config: 30.5.2(@types/node@26.6.12)(supports-color@8.1.1)
       jest-haste-map: 30.5.1
       jest-message-util: 30.5.1
       jest-regex-util: 30.5.0
       jest-resolve: 30.5.1
-      jest-resolve-dependencies: 30.5.2
-      jest-runner: 30.5.2
-      jest-runtime: 30.5.2
-      jest-snapshot: 30.5.2
+      jest-resolve-dependencies: 30.5.2(supports-color@8.1.1)
+      jest-runner: 30.5.2(supports-color@8.1.1)
+      jest-runtime: 30.5.2(supports-color@8.1.1)
+      jest-snapshot: 30.5.2(supports-color@8.1.1)
       jest-util: 30.5.1
       jest-validate: 30.5.1
       jest-watcher: 30.5.2
@@ -3492,10 +3492,10 @@ snapshots:
     dependencies:
       '@jest/get-type': 30.5.0
 
-  '@jest/expect@30.5.2':
+  '@jest/expect@30.5.2(supports-color@8.1.1)':
     dependencies:
       expect: 30.5.2
-      jest-snapshot: 30.5.2
+      jest-snapshot: 30.5.2(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -3510,10 +3510,10 @@ snapshots:
 
   '@jest/get-type@30.5.0': {}
 
-  '@jest/globals@30.5.2':
+  '@jest/globals@30.5.2(supports-color@8.1.1)':
     dependencies:
       '@jest/environment': 30.5.2
-      '@jest/expect': 30.5.2
+      '@jest/expect': 30.5.2(supports-color@8.1.1)
       '@jest/types': 30.5.1
       jest-mock: 30.5.2
     transitivePeerDependencies:
@@ -3524,12 +3524,12 @@ snapshots:
       '@types/node': 26.6.12
       jest-regex-util: 30.5.0
 
-  '@jest/reporters@30.5.2':
+  '@jest/reporters@30.5.2(supports-color@8.1.1)':
     dependencies:
       '@bcoe/v8-coverage': 0.2.3
       '@jest/console': 30.5.2
       '@jest/test-result': 30.5.2
-      '@jest/transform': 30.5.2
+      '@jest/transform': 30.5.2(supports-color@8.1.1)
       '@jest/types': 30.5.1
       '@jridgewell/trace-mapping': 0.3.31
       '@types/node': 26.6.12
@@ -3539,9 +3539,9 @@ snapshots:
       glob: 15.0.3
       graceful-fs: 4.2.12
       istanbul-lib-coverage: 3.2.2
-      istanbul-lib-instrument: 6.0.3
+      istanbul-lib-instrument: 6.0.3(supports-color@8.1.1)
       istanbul-lib-report: 3.0.1
-      istanbul-lib-source-maps: 5.0.6
+      istanbul-lib-source-maps: 5.0.6(supports-color@8.1.1)
       istanbul-reports: 3.2.0
       jest-message-util: 30.5.1
       jest-util: 30.5.1
@@ -3584,12 +3584,12 @@ snapshots:
       jest-haste-map: 30.5.1
       slash: 3.0.0
 
-  '@jest/transform@30.5.2':
+  '@jest/transform@30.5.2(supports-color@8.1.1)':
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@jest/types': 30.5.1
       '@jridgewell/trace-mapping': 0.3.31
-      babel-plugin-istanbul: 8.0.0
+      babel-plugin-istanbul: 8.0.0(supports-color@8.1.1)
       chalk: 4.1.2
       convert-source-map: 2.0.0
       fast-json-stable-stringify: 2.1.0
@@ -3987,25 +3987,25 @@ snapshots:
 
   argparse@3.0.4: {}
 
-  babel-jest@30.5.2(@babel/core@7.29.19):
+  babel-jest@30.5.2(@babel/core@7.29.19(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
-      '@babel/core': 7.29.19
-      '@jest/transform': 30.5.2
+      '@babel/core': 7.29.19(supports-color@8.1.1)
+      '@jest/transform': 30.5.2(supports-color@8.1.1)
       '@types/babel__core': 7.20.5
-      babel-plugin-istanbul: 8.0.0
-      babel-preset-jest: 30.5.0(@babel/core@7.29.19)
+      babel-plugin-istanbul: 8.0.0(supports-color@8.1.1)
+      babel-preset-jest: 30.5.0(@babel/core@7.29.19(supports-color@8.1.1))
       chalk: 4.1.2
       graceful-fs: 4.2.12
       slash: 3.0.0
     transitivePeerDependencies:
       - supports-color
 
-  babel-plugin-istanbul@8.0.0:
+  babel-plugin-istanbul@8.0.0(supports-color@8.1.1):
     dependencies:
       '@babel/helper-plugin-utils': 7.29.17
       '@istanbuljs/load-nyc-config': 1.1.0
       '@istanbuljs/schema': 0.1.6
-      istanbul-lib-instrument: 6.0.3
+      istanbul-lib-instrument: 6.0.3(supports-color@8.1.1)
       test-exclude: 7.0.2
     transitivePeerDependencies:
       - supports-color
@@ -4014,30 +4014,30 @@ snapshots:
     dependencies:
       '@types/babel__core': 7.20.5
 
-  babel-preset-current-node-syntax@1.2.0(@babel/core@7.29.19):
+  babel-preset-current-node-syntax@1.2.0(@babel/core@7.29.19(supports-color@8.1.1)):
     dependencies:
-      '@babel/core': 7.29.19
-      '@babel/plugin-syntax-async-generators': 7.8.4(@babel/core@7.29.19)
-      '@babel/plugin-syntax-bigint': 7.8.3(@babel/core@7.29.19)
-      '@babel/plugin-syntax-class-properties': 7.12.13(@babel/core@7.29.19)
-      '@babel/plugin-syntax-class-static-block': 7.14.5(@babel/core@7.29.19)
-      '@babel/plugin-syntax-import-attributes': 7.29.7(@babel/core@7.29.19)
-      '@babel/plugin-syntax-import-meta': 7.10.4(@babel/core@7.29.19)
-      '@babel/plugin-syntax-json-strings': 7.8.3(@babel/core@7.29.19)
-      '@babel/plugin-syntax-logical-assignment-operators': 7.10.4(@babel/core@7.29.19)
-      '@babel/plugin-syntax-nullish-coalescing-operator': 7.8.3(@babel/core@7.29.19)
-      '@babel/plugin-syntax-numeric-separator': 7.10.4(@babel/core@7.29.19)
-      '@babel/plugin-syntax-object-rest-spread': 7.8.3(@babel/core@7.29.19)
-      '@babel/plugin-syntax-optional-catch-binding': 7.8.3(@babel/core@7.29.19)
-      '@babel/plugin-syntax-optional-chaining': 7.8.3(@babel/core@7.29.19)
-      '@babel/plugin-syntax-private-property-in-object': 7.14.5(@babel/core@7.29.19)
-      '@babel/plugin-syntax-top-level-await': 7.14.5(@babel/core@7.29.19)
+      '@babel/core': 7.29.19(supports-color@8.1.1)
+      '@babel/plugin-syntax-async-generators': 7.8.4(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-bigint': 7.8.3(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-class-properties': 7.12.13(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-class-static-block': 7.14.5(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-import-attributes': 7.29.7(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-import-meta': 7.10.4(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-json-strings': 7.8.3(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-logical-assignment-operators': 7.10.4(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-nullish-coalescing-operator': 7.8.3(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-numeric-separator': 7.10.4(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-object-rest-spread': 7.8.3(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-optional-catch-binding': 7.8.3(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-optional-chaining': 7.8.3(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-private-property-in-object': 7.14.5(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-top-level-await': 7.14.5(@babel/core@7.29.19(supports-color@8.1.1))
 
-  babel-preset-jest@30.5.0(@babel/core@7.29.19):
+  babel-preset-jest@30.5.0(@babel/core@7.29.19(supports-color@8.1.1)):
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       babel-plugin-jest-hoist: 30.5.0
-      babel-preset-current-node-syntax: 1.2.0(@babel/core@7.29.19)
+      babel-preset-current-node-syntax: 1.2.0(@babel/core@7.29.19(supports-color@8.1.1))
 
   balanced-match@4.0.4: {}
 
@@ -4116,9 +4116,11 @@ snapshots:
       mdn-data: 2.27.1
       source-map-js: 1.3.0
 
-  debug@4.4.3:
+  debug@4.4.3(supports-color@8.1.1):
     dependencies:
       ms: 2.1.3
+    optionalDependencies:
+      supports-color: 8.1.1
 
   dedent@1.7.2: {}
 
@@ -4269,9 +4271,9 @@ snapshots:
 
   istanbul-lib-coverage@3.2.2: {}
 
-  istanbul-lib-instrument@6.0.3:
+  istanbul-lib-instrument@6.0.3(supports-color@8.1.1):
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/parser': 7.29.19
       '@istanbuljs/schema': 0.1.6
       istanbul-lib-coverage: 3.2.2
@@ -4285,10 +4287,10 @@ snapshots:
       make-dir: 4.0.0
       supports-color: 7.2.0
 
-  istanbul-lib-source-maps@5.0.6:
+  istanbul-lib-source-maps@5.0.6(supports-color@8.1.1):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
-      debug: 4.4.3
+      debug: 4.4.3(supports-color@8.1.1)
       istanbul-lib-coverage: 3.2.2
     transitivePeerDependencies:
       - supports-color
@@ -4304,10 +4306,10 @@ snapshots:
       jest-util: 30.5.1
       p-limit: 3.1.0
 
-  jest-circus@30.5.2:
+  jest-circus@30.5.2(supports-color@8.1.1):
     dependencies:
       '@jest/environment': 30.5.2
-      '@jest/expect': 30.5.2
+      '@jest/expect': 30.5.2(supports-color@8.1.1)
       '@jest/test-result': 30.5.2
       '@jest/types': 30.5.1
       '@types/node': 26.6.12
@@ -4318,8 +4320,8 @@ snapshots:
       jest-each: 30.5.2
       jest-matcher-utils: 30.5.2
       jest-message-util: 30.5.1
-      jest-runtime: 30.5.2
-      jest-snapshot: 30.5.2
+      jest-runtime: 30.5.2(supports-color@8.1.1)
+      jest-snapshot: 30.5.2(supports-color@8.1.1)
       jest-util: 30.5.1
       p-limit: 3.1.0
       pretty-format: 30.5.1
@@ -4330,15 +4332,15 @@ snapshots:
       - babel-plugin-macros
       - supports-color
 
-  jest-cli@30.5.2(@types/node@26.6.12):
+  jest-cli@30.5.2(@types/node@26.6.12)(supports-color@8.1.1):
     dependencies:
-      '@jest/core': 30.5.2
+      '@jest/core': 30.5.2(supports-color@8.1.1)
       '@jest/test-result': 30.5.2
       '@jest/types': 30.5.1
       chalk: 4.1.2
       exit-x: 0.2.2
       import-local: 3.2.0
-      jest-config: 30.5.2(@types/node@26.6.12)
+      jest-config: 30.5.2(@types/node@26.6.12)(supports-color@8.1.1)
       jest-util: 30.5.1
       jest-validate: 30.5.1
       yargs: 17.7.3
@@ -4349,25 +4351,25 @@ snapshots:
       - supports-color
       - ts-node
 
-  jest-config@30.5.2(@types/node@26.6.12):
+  jest-config@30.5.2(@types/node@26.6.12)(supports-color@8.1.1):
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@jest/get-type': 30.5.0
       '@jest/pattern': 30.5.0
       '@jest/test-sequencer': 30.5.2
       '@jest/types': 30.5.1
-      babel-jest: 30.5.2(@babel/core@7.29.19)
+      babel-jest: 30.5.2(@babel/core@7.29.19(supports-color@8.1.1))(supports-color@8.1.1)
       chalk: 4.1.2
       ci-info: 4.5.0
       deepmerge: 4.3.1
       glob: 15.0.3
       graceful-fs: 4.2.12
-      jest-circus: 30.5.2
+      jest-circus: 30.5.2(supports-color@8.1.1)
       jest-docblock: 30.5.0
       jest-environment-node: 30.5.2
       jest-regex-util: 30.5.0
       jest-resolve: 30.5.1
-      jest-runner: 30.5.2
+      jest-runner: 30.5.2(supports-color@8.1.1)
       jest-util: 30.5.1
       jest-validate: 30.5.1
       parse-json: 5.2.0
@@ -4456,17 +4458,17 @@ snapshots:
       '@types/node': 26.6.12
       jest-util: 30.5.1
 
-  jest-preset-stylelint@10.0.0(jest@30.5.2(@types/node@26.6.12))(stylelint@18.2.0):
+  jest-preset-stylelint@10.0.0(jest@30.5.2(@types/node@26.6.12)(supports-color@8.1.1))(stylelint@18.2.0):
     optionalDependencies:
-      jest: 30.5.2(@types/node@26.6.12)
+      jest: 30.5.2(@types/node@26.6.12)(supports-color@8.1.1)
       stylelint: 18.2.0
 
   jest-regex-util@30.5.0: {}
 
-  jest-resolve-dependencies@30.5.2:
+  jest-resolve-dependencies@30.5.2(supports-color@8.1.1):
     dependencies:
       jest-regex-util: 30.5.0
-      jest-snapshot: 30.5.2
+      jest-snapshot: 30.5.2(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -4480,13 +4482,13 @@ snapshots:
       slash: 3.0.0
       unrs-resolver: 1.13.0
 
-  jest-runner@30.5.2:
+  jest-runner@30.5.2(supports-color@8.1.1):
     dependencies:
       '@jest/console': 30.5.2
       '@jest/environment': 30.5.2
       '@jest/source-map': 30.5.2
       '@jest/test-result': 30.5.2
-      '@jest/transform': 30.5.2
+      '@jest/transform': 30.5.2(supports-color@8.1.1)
       '@jest/types': 30.5.1
       '@types/node': 26.6.12
       chalk: 4.1.2
@@ -4499,7 +4501,7 @@ snapshots:
       jest-leak-detector: 30.5.1
       jest-message-util: 30.5.1
       jest-resolve: 30.5.1
-      jest-runtime: 30.5.2
+      jest-runtime: 30.5.2(supports-color@8.1.1)
       jest-util: 30.5.1
       jest-watcher: 30.5.2
       jest-worker: 30.5.1
@@ -4507,14 +4509,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jest-runtime@30.5.2:
+  jest-runtime@30.5.2(supports-color@8.1.1):
     dependencies:
       '@jest/environment': 30.5.2
       '@jest/fake-timers': 30.5.2
-      '@jest/globals': 30.5.2
+      '@jest/globals': 30.5.2(supports-color@8.1.1)
       '@jest/source-map': 30.5.2
       '@jest/test-result': 30.5.2
-      '@jest/transform': 30.5.2
+      '@jest/transform': 30.5.2(supports-color@8.1.1)
       '@jest/types': 30.5.1
       '@types/node': 26.6.12
       chalk: 4.1.2
@@ -4528,26 +4530,26 @@ snapshots:
       jest-mock: 30.5.2
       jest-regex-util: 30.5.0
       jest-resolve: 30.5.1
-      jest-snapshot: 30.5.2
+      jest-snapshot: 30.5.2(supports-color@8.1.1)
       jest-util: 30.5.1
       slash: 3.0.0
       strip-bom: 4.0.0
     transitivePeerDependencies:
       - supports-color
 
-  jest-snapshot@30.5.2:
+  jest-snapshot@30.5.2(supports-color@8.1.1):
     dependencies:
-      '@babel/core': 7.29.19
+      '@babel/core': 7.29.19(supports-color@8.1.1)
       '@babel/generator': 7.29.19
-      '@babel/plugin-syntax-jsx': 7.29.17(@babel/core@7.29.19)
-      '@babel/plugin-syntax-typescript': 7.29.17(@babel/core@7.29.19)
+      '@babel/plugin-syntax-jsx': 7.29.17(@babel/core@7.29.19(supports-color@8.1.1))
+      '@babel/plugin-syntax-typescript': 7.29.17(@babel/core@7.29.19(supports-color@8.1.1))
       '@babel/types': 7.29.18
       '@jest/expect-utils': 30.5.2
       '@jest/get-type': 30.5.0
       '@jest/snapshot-utils': 30.5.1
-      '@jest/transform': 30.5.2
+      '@jest/transform': 30.5.2(supports-color@8.1.1)
       '@jest/types': 30.5.1
-      babel-preset-current-node-syntax: 1.2.0(@babel/core@7.29.19)
+      babel-preset-current-node-syntax: 1.2.0(@babel/core@7.29.19(supports-color@8.1.1))
       chalk: 4.1.2
       expect: 30.5.2
       graceful-fs: 4.2.12
@@ -4598,12 +4600,12 @@ snapshots:
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jest@30.5.2(@types/node@26.6.12):
+  jest@30.5.2(@types/node@26.6.12)(supports-color@8.1.1):
     dependencies:
-      '@jest/core': 30.5.2
+      '@jest/core': 30.5.2(supports-color@8.1.1)
       '@jest/types': 30.5.1
       import-local: 3.2.0
-      jest-cli: 30.5.2(@types/node@26.6.12)
+      jest-cli: 30.5.2(@types/node@26.6.12)(supports-color@8.1.1)
     transitivePeerDependencies:
       - '@types/node'
       - babel-plugin-macros
@@ -4765,7 +4767,7 @@ snapshots:
     dependencies:
       find-up: 4.1.0
 
-  postcss-less@8.1.0(postcss@8.5.35):
+  postcss-less@9.0.0(postcss@8.5.35):
     dependencies:
       postcss: 8.5.35
 
