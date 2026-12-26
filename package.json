@@ -9,13 +9,13 @@
     "typecheck": "pnpm -r typecheck"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.1.0",
+    "@changesets/cli": "^3.2.0",
     "@types/node": "^26.6.12",
-    "fallow": "^3.57.0",
+    "fallow": "^3.59.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
-    "oxfmt": "^0.82.0",
-    "typescript": "^7.0.2"
+    "lint-staged": "^17.7.1",
+    "oxfmt": "^0.84.0",
+    "typescript": "^7.1.2"
   },
   "lint-staged": {
     "*.{js,json,md,mjs,ts,yml}": "oxfmt --no-error-on-unmatched-pattern"
